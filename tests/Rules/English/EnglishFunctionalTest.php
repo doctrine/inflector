@@ -44,6 +44,7 @@ class EnglishFunctionalTest extends LanguageFunctionalTestCase
             ['bacterium', 'bacteria'],
             ['baggage', 'baggage'],
             ['basis', 'bases'],
+            ['bias', 'biases'],
             ['bison', 'bison'],
             ['blouse', 'blouses'],
             ['borghese', 'borghese'],
