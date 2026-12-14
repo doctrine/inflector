@@ -22,6 +22,7 @@ class EnglishFunctionalTest extends LanguageFunctionalTestCase
             ['ability', 'abilities'],
             ['abuse', 'abuses'],
             ['acceptancecriterion', 'acceptancecriteria'],
+            ['addendum', 'addendums'],
             ['address', 'addresses'],
             ['advice', 'advice'],
             ['agency', 'agencies'],
@@ -418,6 +419,14 @@ class EnglishFunctionalTest extends LanguageFunctionalTestCase
         );
     }
 
+    public function testSingularizingAddenda(): void
+    {
+        $inflector = $this->createInflector();
+
+        self::assertSame('addendum', $inflector->singularize('addenda'));
+        self::assertSame('Addendum', $inflector->singularize('Addenda'));
+    }
+
     public function testRadiusRemainsUnchangedWhenSingularized(): void
     {
         $inflector = $this->createInflector();
@@ -437,6 +446,7 @@ class EnglishFunctionalTest extends LanguageFunctionalTestCase
     public static function dataPluralUninflectedWhenPluralized(): array
     {
         return [
+            ['addenda'],
             ['media'],
         ];
     }
