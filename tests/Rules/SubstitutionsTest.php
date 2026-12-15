@@ -24,6 +24,13 @@ class SubstitutionsTest extends TestCase
         self::assertSame('spins', $substitutions->inflect('spinor'));
     }
 
+    public function testFlipEmptySubstitutions(): void
+    {
+        $flipped = (new Substitutions())->getFlippedSubstitutions();
+
+        self::assertSame('word', $flipped->inflect('word'));
+    }
+
     public function testInflect(): void
     {
         self::assertSame('spinor', $this->irregular->inflect('spins'));
