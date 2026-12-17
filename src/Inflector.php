@@ -338,7 +338,7 @@ class Inflector
      */
     public function unaccent(string $string): string
     {
-        if (preg_match('/[\x80-\xff]/', $string) === false) {
+        if (preg_match('/[\x80-\xff]/', $string) !== 1) {
             return $string;
         }
 
