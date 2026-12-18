@@ -52,10 +52,12 @@ class FrenchFunctionalTest extends LanguageFunctionalTestCase
             ['monsieur', 'messieurs'],
             ['madame', 'mesdames'],
             ['mademoiselle', 'mesdemoiselles'],
+            ['bal', 'bals'],
             ['chacal', 'chacals'],
             ['carnaval', 'carnavals'],
             ['festival', 'festivals'],
             ['récital', 'récitals'],
+            ['régal', 'régals'],
             ['bois', 'bois'],
             ['mas', 'mas'],
         ];
