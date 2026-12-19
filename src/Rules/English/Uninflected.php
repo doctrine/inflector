@@ -34,6 +34,7 @@ final class Uninflected
     {
         yield from self::getDefault();
 
+        yield new Pattern('addenda');
         yield new Pattern('people');
         yield new Pattern('trivia');
         yield new Pattern('\w+ware$');

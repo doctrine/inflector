@@ -46,6 +46,7 @@ class Inflectible
         yield new Transformation(new Pattern('(^analy)ses$'), '\1sis');
         yield new Transformation(new Pattern('(analy|diagno|^ba|(p)arenthe|(p)rogno|(s)ynop|(t)he)ses$'), '\1\2sis');
         yield new Transformation(new Pattern('(tax)a$'), '\1on');
+        yield new Transformation(new Pattern('^(a)ddenda$'), '\1ddendum');
         yield new Transformation(new Pattern('(c)riteria$'), '\1riterion');
         yield new Transformation(new Pattern('([ti])a(?<!regatta)$'), '\1um');
         yield new Transformation(new Pattern('(p)eople$'), '\1\2erson');
