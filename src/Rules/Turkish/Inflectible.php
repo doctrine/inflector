@@ -20,6 +20,7 @@ class Inflectible
     /** @return Transformation[] */
     public static function getPlural(): iterable
     {
+        yield new Transformation(new Pattern('/^([Kk]ontrol|[Pp]rotokol|[Ss]aat|[Ss]antral|[Ss]embol)$/u'), '\1ler');
         yield new Transformation(new Pattern('/([eöiü][^aoıueöiü]{0,6})$/u'), '\1ler');
         yield new Transformation(new Pattern('/([aoıu][^aoıueöiü]{0,6})$/u'), '\1lar');
     }

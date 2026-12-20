@@ -24,6 +24,12 @@ class TurkishFunctionalTest extends LanguageFunctionalTestCase
             ['ben', 'biz'],
             ['sen', 'siz'],
             ['o', 'onlar'],
+            ['kontrol', 'kontroller'],
+            ['protokol', 'protokoller'],
+            ['saat', 'saatler'],
+            ['Saat', 'Saatler'],
+            ['santral', 'santraller'],
+            ['sembol', 'semboller'],
         ];
     }
 
