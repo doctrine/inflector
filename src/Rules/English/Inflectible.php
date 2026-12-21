@@ -76,6 +76,7 @@ class Inflectible
         yield new Transformation(new Pattern('(tax)on$'), '\1a');
         yield new Transformation(new Pattern('(c)riterion$'), '\1riteria');
         yield new Transformation(new Pattern('(p)erson$'), '\1eople');
+        yield new Transformation(new Pattern('^(german|roman|shaman|talisman)$'), '\1s');
         yield new Transformation(new Pattern('(m)an$'), '\1en');
         yield new Transformation(new Pattern('(c)hild$'), '\1hildren');
         yield new Transformation(new Pattern('(f)oot$'), '\1eet');
