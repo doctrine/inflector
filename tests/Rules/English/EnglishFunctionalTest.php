@@ -422,6 +422,17 @@ class EnglishFunctionalTest extends LanguageFunctionalTestCase
         );
     }
 
+    public function testSingularizingRegularPluralsEndingInMansPreservesCase(): void
+    {
+        $inflector = $this->createInflector();
+
+        self::assertSame('GERMAN', $inflector->singularize('GERMANS'));
+        self::assertSame('ROMAN', $inflector->singularize('ROMANS'));
+        self::assertSame('SHAMAN', $inflector->singularize('SHAMANS'));
+        self::assertSame('TALISMAN', $inflector->singularize('TALISMANS'));
+        self::assertSame('German', $inflector->singularize('Germans'));
+    }
+
     public function testRadiusRemainsUnchangedWhenSingularized(): void
     {
         $inflector = $this->createInflector();

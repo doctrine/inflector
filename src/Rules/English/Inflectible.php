@@ -76,6 +76,7 @@ class Inflectible
         yield new Transformation(new Pattern('(tax)on$'), '\1a');
         yield new Transformation(new Pattern('(c)riterion$'), '\1riteria');
         yield new Transformation(new Pattern('(p)erson$'), '\1eople');
+        yield new Transformation(new Pattern('^(german|roman|shaman|talisman)$'), '\1s');
         yield new Transformation(new Pattern('(m)an$'), '\1en');
         yield new Transformation(new Pattern('(c)hild$'), '\1hildren');
         yield new Transformation(new Pattern('(f)oot$'), '\1eet');
@@ -127,7 +128,6 @@ class Inflectible
         yield new Substitution(new Word('gas'), new Word('gases'));
         yield new Substitution(new Word('genie'), new Word('genies'));
         yield new Substitution(new Word('genus'), new Word('genera'));
-        yield new Substitution(new Word('german'), new Word('germans'));
         yield new Substitution(new Word('goose'), new Word('geese'));
         yield new Substitution(new Word('graffito'), new Word('graffiti'));
         yield new Substitution(new Word('grave'), new Word('graves'));
@@ -163,11 +163,9 @@ class Inflectible
         yield new Substitution(new Word('penis'), new Word('penises'));
         yield new Substitution(new Word('person'), new Word('people'));
         yield new Substitution(new Word('plateau'), new Word('plateaux'));
-        yield new Substitution(new Word('roman'), new Word('romans'));
         yield new Substitution(new Word('runner-up'), new Word('runners-up'));
         yield new Substitution(new Word('safe'), new Word('safes'));
         yield new Substitution(new Word('save'), new Word('saves'));
-        yield new Substitution(new Word('shaman'), new Word('shamans'));
         yield new Substitution(new Word('sex'), new Word('sexes'));
         yield new Substitution(new Word('sieve'), new Word('sieves'));
         yield new Substitution(new Word('soliloquy'), new Word('soliloquies'));
@@ -176,7 +174,6 @@ class Inflectible
         yield new Substitution(new Word('syllabus'), new Word('syllabi'));
         yield new Substitution(new Word('testis'), new Word('testes'));
         yield new Substitution(new Word('thief'), new Word('thieves'));
-        yield new Substitution(new Word('talisman'), new Word('talismans'));
         yield new Substitution(new Word('tooth'), new Word('teeth'));
         yield new Substitution(new Word('tornado'), new Word('tornadoes'));
         yield new Substitution(new Word('trilby'), new Word('trilbys'));
