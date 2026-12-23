@@ -104,6 +104,7 @@ class Inflectible
         yield new Substitution(new Word('brownie'), new Word('brownies'));
         yield new Substitution(new Word('cache'), new Word('caches'));
         yield new Substitution(new Word('cafe'), new Word('cafes'));
+        yield new Substitution(new Word('canoe'), new Word('canoes'));
         yield new Substitution(new Word('canvas'), new Word('canvases'));
         yield new Substitution(new Word('cave'), new Word('caves'));
         yield new Substitution(new Word('chateau'), new Word('chateaux'));
@@ -120,9 +121,11 @@ class Inflectible
         yield new Substitution(new Word('echo'), new Word('echoes'));
         yield new Substitution(new Word('emphasis'), new Word('emphases'));
         yield new Substitution(new Word('epoch'), new Word('epochs'));
+        yield new Substitution(new Word('excuse'), new Word('excuses'));
         yield new Substitution(new Word('foe'), new Word('foes'));
         yield new Substitution(new Word('foot'), new Word('feet'));
         yield new Substitution(new Word('fungus'), new Word('fungi'));
+        yield new Substitution(new Word('fuse'), new Word('fuses'));
         yield new Substitution(new Word('ganglion'), new Word('ganglions'));
         yield new Substitution(new Word('gas'), new Word('gases'));
         yield new Substitution(new Word('genie'), new Word('genies'));
@@ -132,6 +135,7 @@ class Inflectible
         yield new Substitution(new Word('grave'), new Word('graves'));
         yield new Substitution(new Word('hippopotamus'), new Word('hippopotami'));
         yield new Substitution(new Word('hoax'), new Word('hoaxes'));
+        yield new Substitution(new Word('hoe'), new Word('hoes'));
         yield new Substitution(new Word('hoof'), new Word('hoofs'));
         yield new Substitution(new Word('human'), new Word('humans'));
         yield new Substitution(new Word('iris'), new Word('irises'));
@@ -146,6 +150,7 @@ class Inflectible
         yield new Substitution(new Word('mongoose'), new Word('mongooses'));
         yield new Substitution(new Word('motto'), new Word('mottoes'));
         yield new Substitution(new Word('move'), new Word('moves'));
+        yield new Substitution(new Word('muse'), new Word('muses'));
         yield new Substitution(new Word('mythos'), new Word('mythoi'));
         yield new Substitution(new Word('neurosis'), new Word('neuroses'));
         yield new Substitution(new Word('niche'), new Word('niches'));
@@ -154,6 +159,7 @@ class Inflectible
         yield new Substitution(new Word('numen'), new Word('numina'));
         yield new Substitution(new Word('nursery'), new Word('nurseries'));
         yield new Substitution(new Word('oasis'), new Word('oases'));
+        yield new Substitution(new Word('oboe'), new Word('oboes'));
         yield new Substitution(new Word('occiput'), new Word('occiputs'));
         yield new Substitution(new Word('octopus'), new Word('octopuses'));
         yield new Substitution(new Word('opus'), new Word('opuses'));
@@ -173,6 +179,7 @@ class Inflectible
         yield new Substitution(new Word('syllabus'), new Word('syllabi'));
         yield new Substitution(new Word('testis'), new Word('testes'));
         yield new Substitution(new Word('thief'), new Word('thieves'));
+        yield new Substitution(new Word('toe'), new Word('toes'));
         yield new Substitution(new Word('tooth'), new Word('teeth'));
         yield new Substitution(new Word('tornado'), new Word('tornadoes'));
         yield new Substitution(new Word('trilby'), new Word('trilbys'));
