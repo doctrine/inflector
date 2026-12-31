@@ -142,6 +142,7 @@ class Inflectible
         yield new Substitution(new Word('man'), new Word('men'));
         yield new Substitution(new Word('medium'), new Word('media'));
         yield new Substitution(new Word('memorandum'), new Word('memoranda'));
+        yield new Substitution(new Word('mezze'), new Word('mezzes'));
         yield new Substitution(new Word('money'), new Word('monies'));
         yield new Substitution(new Word('mongoose'), new Word('mongooses'));
         yield new Substitution(new Word('motto'), new Word('mottoes'));

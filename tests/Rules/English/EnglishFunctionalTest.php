@@ -210,6 +210,7 @@ class EnglishFunctionalTest extends LanguageFunctionalTestCase
             ['mess', 'messes'],
             ['metadata', 'metadata'],
             ['mews', 'mews'],
+            ['mezze', 'mezzes'],
             ['middleware', 'middleware'],
             ['money', 'money'],
             ['moose', 'moose'],
