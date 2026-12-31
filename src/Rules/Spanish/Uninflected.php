@@ -24,6 +24,10 @@ final class Uninflected
     private static function getDefault(): iterable
     {
         yield new Pattern('lunes');
+        yield new Pattern('martes');
+        yield new Pattern('miércoles');
+        yield new Pattern('jueves');
+        yield new Pattern('viernes');
         yield new Pattern('rompecabezas');
         yield new Pattern('crisis');
     }
