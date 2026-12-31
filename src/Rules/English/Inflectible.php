@@ -32,7 +32,7 @@ class Inflectible
         yield new Transformation(new Pattern('ouses$'), 'ouse');
         yield new Transformation(new Pattern('([^a])uses$'), '\1us');
         yield new Transformation(new Pattern('([m|l])ice$'), '\1ouse');
-        yield new Transformation(new Pattern('(x|ch|ss|sh)es$'), '\1');
+        yield new Transformation(new Pattern('(x|ch|ss|sh|zz|tz)es$'), '\1');
         yield new Transformation(new Pattern('(m)ovies$'), '\1\2ovie');
         yield new Transformation(new Pattern('(s)eries$'), '\1\2eries');
         yield new Transformation(new Pattern('([^aeiouy]|qu)ies$'), '\1y');
@@ -67,7 +67,7 @@ class Inflectible
         yield new Transformation(new Pattern('^(ox)$'), '\1\2en');
         yield new Transformation(new Pattern('([m|l])ouse$'), '\1ice');
         yield new Transformation(new Pattern('(matr|vert|ind)(ix|ex)$'), '\1ices');
-        yield new Transformation(new Pattern('(x|ch|ss|sh)$'), '\1es');
+        yield new Transformation(new Pattern('(x|ch|ss|sh|zz|tz)$'), '\1es');
         yield new Transformation(new Pattern('([^aeiouy]|qu)y$'), '\1ies');
         yield new Transformation(new Pattern('(hive|gulf)$'), '\1s');
         yield new Transformation(new Pattern('(?:([^f])fe|([lr])f)$'), '\1\2ves');
@@ -142,6 +142,7 @@ class Inflectible
         yield new Substitution(new Word('man'), new Word('men'));
         yield new Substitution(new Word('medium'), new Word('media'));
         yield new Substitution(new Word('memorandum'), new Word('memoranda'));
+        yield new Substitution(new Word('mezze'), new Word('mezzes'));
         yield new Substitution(new Word('money'), new Word('monies'));
         yield new Substitution(new Word('mongoose'), new Word('mongooses'));
         yield new Substitution(new Word('motto'), new Word('mottoes'));
