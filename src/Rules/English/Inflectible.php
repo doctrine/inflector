@@ -36,6 +36,7 @@ class Inflectible
         yield new Transformation(new Pattern('(m)ovies$'), '\1\2ovie');
         yield new Transformation(new Pattern('(s)eries$'), '\1\2eries');
         yield new Transformation(new Pattern('([^aeiouy]|qu)ies$'), '\1y');
+        yield new Transformation(new Pattern('(erve|curve|eeve)s$'), '\1');
         yield new Transformation(new Pattern('([lr])ves$'), '\1f');
         yield new Transformation(new Pattern('(tive)s$'), '\1');
         yield new Transformation(new Pattern('(hive)s$'), '\1');
