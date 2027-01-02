@@ -14,7 +14,10 @@ final class Uninflected
         yield from self::getDefault();
 
         yield new Pattern('bois');
+        yield new Pattern('chaux');
+        yield new Pattern('faux');
         yield new Pattern('mas');
+        yield new Pattern('taux');
     }
 
     /** @return Pattern[] */

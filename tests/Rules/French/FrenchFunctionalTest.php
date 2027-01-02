@@ -30,6 +30,9 @@ class FrenchFunctionalTest extends LanguageFunctionalTestCase
             ['pou', 'poux'],
             ['gaz', 'gaz'],
             ['tuyau', 'tuyaux'],
+            ['étau', 'étaux'],
+            ['matériau', 'matériaux'],
+            ['noyau', 'noyaux'],
             ['nouveau', 'nouveaux'],
             ['aveu', 'aveux'],
             ['bleu', 'bleus'],
@@ -40,6 +43,11 @@ class FrenchFunctionalTest extends LanguageFunctionalTestCase
             ['sarrau', 'sarraus'],
             ['journal', 'journaux'],
             ['local', 'locaux'],
+            ['animal', 'animaux'],
+            ['global', 'globaux'],
+            ['hôpital', 'hôpitaux'],
+            ['métal', 'métaux'],
+            ['signal', 'signaux'],
             ['détail', 'détails'],
             ['bail', 'baux'],
             ['corail', 'coraux'],
@@ -60,6 +68,9 @@ class FrenchFunctionalTest extends LanguageFunctionalTestCase
             ['régal', 'régals'],
             ['bois', 'bois'],
             ['mas', 'mas'],
+            ['chaux', 'chaux'],
+            ['faux', 'faux'],
+            ['taux', 'taux'],
         ];
     }
 
