@@ -275,6 +275,7 @@ class EnglishFunctionalTest extends LanguageFunctionalTestCase
             ['rhinoceros', 'rhinoceros'],
             ['rice', 'rice'],
             ['roof', 'roofs'],
+            ['rave', 'raves'],
             ['runner-up', 'runners-up'],
             ['safe', 'safes'],
             ['salesperson', 'salespeople'],
